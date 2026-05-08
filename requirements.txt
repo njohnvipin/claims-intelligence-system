@@ -1,0 +1,11 @@
+streamlit
+chromadb
+langchain
+langchain-ollama
+
+pytesseract
+opencv-python
+pillow
+
+sentence-transformers
+numpy
